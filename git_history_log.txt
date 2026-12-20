@@ -1,0 +1,62 @@
+GIT HISTORY LOG
+Project: Dubai Traffic System
+
+1. Initialize Git
+
+Command:
+git init
+
+Output:
+Initialized empty Git repository in C:/Users/ALAMEIA/Documents/dubai_traffic_system/.git/
+
+
+2. Check Git Status
+
+Command:
+git status
+
+Output:
+On branch main
+
+No commits yet
+
+Untracked files:
+    architectural_proposal.md
+
+
+3. Stage the Proposal
+
+Command:
+git add architectural_proposal.md
+
+Output:
+warning: in the working copy of 'architectural_proposal.md',
+LF will be replaced by CRLF the next time Git touches it
+
+
+4. Create Initial Commit
+
+Command:
+git commit -m "Initial commit: Dubai Traffic architectural proposal"
+
+Output:
+[main (root-commit) c1d3029] Initial commit: Dubai Traffic architectural proposal
+1 file changed, 84 insertions(+)
+create mode 100644 architectural_proposal.md
+
+
+5. Push to GitHub
+
+Command:
+git push -u origin main
+
+Output:
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 3.67 KiB | 3.67 MiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/janahaithemsamir-pixel/dubai_traffic_system.git
+[new branch] main -> main
+branch 'main' set up to track 'origin/main'.
